@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnakeSol Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white font-sans min-h-screen flex flex-col">
+  <!-- Header -->
+  <header class="bg-[#111] border-b border-white/10 flex justify-between items-center px-6 py-4">
+    <h1 class="text-2xl font-bold text-yellow-400">SnakeSol</h1>
+    <div>
+      <button id="logoutBtn" class="bg-yellow-500 text-black px-4 py-2 rounded-lg font-semibold hover:bg-yellow-400">Logout</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 grid lg:grid-cols-3 gap-6 p-6">
+    
+    <!-- Leaderboard -->
+    <section class="bg-[#1a1a1a] p-5 rounded-xl border border-white/10">
+      <h2 class="text-xl font-bold text-yellow-400 mb-3">🏆 Leaderboard</h2>
+      <ul class="space-y-2">
+        <li>1. Mr-1221z — $20,206.60</li>
+        <li>2. Quantum — $18,814.05</li>
+        <li>3. Denis237 — $9,779.76</li>
+      </ul>
+    </section>
+
+    <!-- Wallet -->
+    <section class="bg-[#1a1a1a] p-5 rounded-xl border border-white/10 text-center">
+      <h2 class="text-xl font-bold text-green-400 mb-4">💰 Wallet</h2>
+      <p class="text-3xl font-semibold">$0.00</p>
+      <p class="text-white/60">0.0000 SOL</p>
+      <div class="mt-4 flex flex-col gap-3">
+        <button class="bg-green-500 hover:bg-green-400 text-black font-semibold py-2 rounded-lg">Add Funds</button>
+        <button class="bg-blue-500 hover:bg-blue-400 text-white font-semibold py-2 rounded-lg">Cash Out</button>
+      </div>
+    </section>
+
+    <!-- Join Game -->
+    <section class="bg-[#1a1a1a] p-5 rounded-xl border border-white/10 text-center">
+      <h2 class="text-xl font-bold text-yellow-400 mb-4">🎮 Join Game</h2>
+      <div class="flex justify-center gap-3 mb-4">
+        <button class="bg-yellow-500 hover:bg-yellow-400 px-4 py-2 rounded-md">$1</button>
+        <button class="bg-yellow-500 hover:bg-yellow-400 px-4 py-2 rounded-md">$5</button>
+        <button class="bg-yellow-500 hover:bg-yellow-400 px-4 py-2 rounded-md">$20</button>
+      </div>
+      <button class="bg-yellow-600 hover:bg-yellow-500 text-black px-6 py-3 rounded-xl font-bold w-full">JOIN GAME</button>
+    </section>
+
+    <!-- Friends -->
+    <section class="bg-[#1a1a1a] p-5 rounded-xl border border-white/10 lg:col-span-2">
+      <h2 class="text-xl font-bold text-blue-400 mb-3">👥 Friends</h2>
+      <p class="text-white/60">No friends yet... add some!</p>
+      <button class="mt-3 bg-blue-500 hover:bg-blue-400 text-white px-4 py-2 rounded-lg font-semibold">Add Friends</button>
+    </section>
+
+    <!-- Customize -->
+    <section class="bg-[#1a1a1a] p-5 rounded-xl border border-white/10">
+      <h2 class="text-xl font-bold text-purple-400 mb-3">🎨 Customize</h2>
+      <p class="text-white/60 mb-3">Change appearance coming soon...</p>
+      <button class="bg-purple-600 hover:bg-purple-500 text-white px-4 py-2 rounded-lg font-semibold">Edit Profile</button>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-4 text-white/40 border-t border-white/10 text-sm">
+    © 2025 SnakeSol — Educational Web3 Demo
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnakeSol Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white font-sans min-h-screen flex flex-col">
+  <!-- Header -->
+  <header class="bg-[#111] border-b border-white/10 flex justify-between items-center px-6 py-4">
+    <h1 class="text-2xl font-bold text-yellow-400">SnakeSol</h1>
+    <div>
+      <button id="logoutBtn" class="bg-yellow-500 text-black px-4 py-2 rounded-lg font-semibold hover:bg-yellow-400">Logout</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 grid lg:grid-cols-3 gap-6 p-6">
+    
+    <!-- Leaderboard -->
+    <section class="bg-[#1a1a1a] p-5 rounded-xl border border-white/10">
+      <h2 class="text-xl font-bold text-yellow-400 mb-3">🏆 Leaderboard</h2>
+      <ul class="space-y-2">
+        <li>1. Mr-1221z — $20,206.60</li>
+        <li>2. Quantum — $18,814.05</li>
+        <li>3. Denis237 — $9,779.76</li>
+      </ul>
+    </section>
+
+    <!-- Wallet -->
+    <section class="bg-[#1a1a1a] p-5 rounded-xl border border-white/10 text-center">
+      <h2 class="text-xl font-bold text-green-400 mb-4">💰 Wallet</h2>
+      <p class="text-3xl font-semibold">$0.00</p>
+      <p class="text-white/60">0.0000 SOL</p>
+      <div class="mt-4 flex flex-col gap-3">
+        <button class="bg-green-500 hover:bg-green-400 text-black font-semibold py-2 rounded-lg">Add Funds</button>
+        <button class="bg-blue-500 hover:bg-blue-400 text-white font-semibold py-2 rounded-lg">Cash Out</button>
+      </div>
+    </section>
+
+    <!-- Join Game -->
+    <section class="bg-[#1a1a1a] p-5 rounded-xl border border-white/10 text-center">
+      <h2 class="text-xl font-bold text-yellow-400 mb-4">🎮 Join Game</h2>
+      <div class="flex justify-center gap-3 mb-4">
+        <button class="bg-yellow-500 hover:bg-yellow-400 px-4 py-2 rounded-md">$1</button>
+        <button class="bg-yellow-500 hover:bg-yellow-400 px-4 py-2 rounded-md">$5</button>
+        <button class="bg-yellow-500 hover:bg-yellow-400 px-4 py-2 rounded-md">$20</button>
+      </div>
+      <button class="bg-yellow-600 hover:bg-yellow-500 text-black px-6 py-3 rounded-xl font-bold w-full">JOIN GAME</button>
+    </section>
+
+    <!-- Friends -->
+    <section class="bg-[#1a1a1a] p-5 rounded-xl border border-white/10 lg:col-span-2">
+      <h2 class="text-xl font-bold text-blue-400 mb-3">👥 Friends</h2>
+      <p class="text-white/60">No friends yet... add some!</p>
+      <button class="mt-3 bg-blue-500 hover:bg-blue-400 text-white px-4 py-2 rounded-lg font-semibold">Add Friends</button>
+    </section>
+
+    <!-- Customize -->
+    <section class="bg-[#1a1a1a] p-5 rounded-xl border border-white/10">
+      <h2 class="text-xl font-bold text-purple-400 mb-3">🎨 Customize</h2>
+      <p class="text-white/60 mb-3">Change appearance coming soon...</p>
+      <button class="bg-purple-600 hover:bg-purple-500 text-white px-4 py-2 rounded-lg font-semibold">Edit Profile</button>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-4 text-white/40 border-t border-white/10 text-sm">
+    © 2025 SnakeSol — Educational Web3 Demo
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnakeSol | Solana Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Firebase SDKs -->
+  <script type="module" src="https://www.gstatic.com/firebasejs/10.12.3/firebase-app.js"></script>
+  <script type="module" src="https://www.gstatic.com/firebasejs/10.12.3/firebase-auth.js"></script>
+  <script type="module" src="https://www.gstatic.com/firebasejs/10.12.3/firebase-firestore.js"></script>
+</head>
+
+<body>
+
+  <!-- Floating Particle Background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <h2>Login to SnakeSol</h2>
+
+      <input 
+        type="text" 
+        id="usernameInput" 
+        placeholder="Enter your username"
+      />
+
+      <div class="modal-actions">
+        <button id="closeModal" class="btn-secondary modal-btn">Cancel</button>
+        <button id="confirmLogin" class="btn-primary modal-btn">Login</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- WITHDRAW MODAL -->
+  <div id="withdrawModal" class="modal">
+    <div class="modal-content">
+      <h2>Withdraw SOL</h2>
+
+      <input 
+        type="number" 
+        id="withdrawAmount" 
+        placeholder="Enter amount (min 1 SOL)"
+        min="1"
+      />
+
+      <div class="modal-actions">
+        <button id="closeWithdrawModal" class="btn-secondary modal-btn">Cancel</button>
+        <button id="confirmWithdraw" class="btn-primary modal-btn">Request</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">🐍 SnakeSol</div>
+    <button id="loginBtn" class="login-btn">Login</button>
+  </header>
+
+  <!-- Welcome Section -->
+  <section class="welcome-banner">
+    <p id="welcomeText">👋 Welcome, guest!</p>
+  </section>
+
+  <!-- Main Dashboard -->
+  <main class="dashboard">
+
+    <!-- WALLET CARD -->
+    <div class="card wallet-card">
+      <h2>Wallet Overview</h2>
+
+      <p>
+        Connected Address:
+        <span id="walletAddress">Not Connected</span>
+        <button id="copyWalletBtn" class="copy-btn" style="display:none;">📋 Copy</button>
+      </p>
+
+      <button id="connectWallet" class="btn-primary">Connect Wallet</button>
+      <button id="depositBtn" class="btn-secondary">Deposit 1 SOL</button>
+      <button id="withdrawBtn" class="btn-secondary">Withdraw SOL</button>
+    </div>
+
+    <!-- ACCOUNT STATS -->
+    <div class="card stats-card">
+      <h2>Account Stats</h2>
+      <p>Total Deposits: <span id="totalDeposits">0 SOL</span></p>
+      <p>Last Transaction: <span id="lastTransaction">None</span></p>
+    </div>
+
+    <!-- LEADERBOARD -->
+    <div class="card leaderboard-card">
+      <h2>Top Contributors</h2>
+      <ul id="leaderboard">
+        <li>Loading...</li>
+      </ul>
+    </div>
+
+    <!-- NETWORK ACTIVITY -->
+    <div class="card activity-card">
+      <h2>Network Activity</h2>
+      <p>• Solana TPS: 4,328</p>
+      <p>• Network Health: Excellent ✅</p>
+      <p>• Current Epoch: #512</p>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 SnakeSol — Built on Solana Network</p>
+  </footer>
+
+  <!-- Solana Web3 Library -->
+  <script src="https://unpkg.com/@solana/web3.js@latest/lib/index.iife.min.js"></script>
+
+  <!-- Main JavaScript -->
+  <script type="module" src="script.js"></script>
+
+  <!-- Loading Overlay -->
+  <div id="loadingOverlay">
+    <div class="loader"></div>
+    <p>Processing Transaction...</p>
+  </div>
+
+</body>
+</html>

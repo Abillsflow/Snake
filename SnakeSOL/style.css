@@ -1,0 +1,327 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: #f0f0f0;
+  overflow-x: hidden;
+}
+
+/* PARTICLE CANVAS */
+#particleCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* Animated Background Gradient */
+body {
+  background: linear-gradient(270deg, #0a0020, #1a0040, #002a3f, #0a0020);
+  background-size: 800% 800%;
+  animation: moveBackground 15s ease infinite;
+}
+
+@keyframes moveBackground {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(10, 10, 10, 0.85);
+  border-bottom: 1px solid #1f1f1f;
+  padding: 1rem 2rem;
+  backdrop-filter: blur(12px);
+}
+
+.logo {
+  font-weight: 700;
+  color: #00ffa3;
+  font-size: 1.3rem;
+}
+
+.login-btn {
+  background: #9945ff;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #00ffa3;
+  color: #000;
+}
+
+/* =========================================================
+   WELCOME BANNER
+========================================================= */
+
+.welcome-banner {
+  margin: 1rem 2rem;
+  background: linear-gradient(90deg, #9945ff33, #00ffa333);
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* =========================================================
+   DASHBOARD GRID
+========================================================= */
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.card {
+  background: rgba(18, 18, 18, 0.7);
+  border: 1px solid rgba(153, 69, 255, 0.4);
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 
+    0 0 15px rgba(153, 69, 255, 0.15),
+    0 0 20px rgba(0, 255, 163, 0.1) inset;
+  transition: 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+.card:hover {
+  box-shadow: 
+    0 0 25px rgba(153, 69, 255, 0.35),
+    0 0 25px rgba(0, 255, 163, 0.25) inset;
+  transform: translateY(-4px);
+}
+
+.card h2 {
+  color: #00ffa3;
+  margin-bottom: 1rem;
+}
+
+/* List formatting */
+ul { list-style: none; padding: 0; margin: 0; }
+ul li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #222;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.btn-primary {
+  background: linear-gradient(90deg, #9945ff, #00ffa3);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.7rem 1.2rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  width: 100%;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.25);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.06);
+  color: #00ffa3;
+  border: 1px solid #00ffa3;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  width: 100%;
+}
+
+.btn-secondary:hover {
+  background: #00ffa3;
+  color: #000;
+}
+
+/* Tiny copy button */
+.copy-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #00ffa3;
+  border: 1px solid #00ffa3;
+  padding: 0.3rem 0.7rem;
+  margin-left: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: 0.3s ease;
+}
+
+.copy-btn:hover {
+  background: #00ffa3;
+  color: #000;
+}
+
+/* =========================================================
+   LOGIN & WITHDRAW MODALS
+========================================================= */
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(14px);
+  background: rgba(0, 0, 0, 0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal-content {
+  background: rgba(18, 18, 18, 0.6);
+  border: 1px solid rgba(153, 69, 255, 0.35);
+  box-shadow:
+    0 0 25px rgba(153, 69, 255, 0.4),
+    0 0 30px rgba(0, 255, 163, 0.25) inset;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 330px;
+  animation: glassPop 0.35s ease;
+  backdrop-filter: blur(16px);
+}
+
+@keyframes glassPop {
+  0% { transform: scale(0.7); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.modal-content h2 {
+  color: #00ffa3;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 8px #00ffa355;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.modal-btn { width: 100%; }
+
+/* Input */
+#usernameInput, 
+#withdrawAmount {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #9945ff;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+#usernameInput:focus,
+#withdrawAmount:focus {
+  border-color: #00ffa3;
+  box-shadow: 0 0 8px #00ffa3aa;
+}
+
+/* =========================================================
+   LOADING OVERLAY
+========================================================= */
+
+#loadingOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  color: #00ffa3;
+  font-weight: 600;
+  font-size: 1.1rem;
+  z-index: 3000;
+}
+
+.loader {
+  border: 4px solid rgba(255, 255, 255, 0.08);
+  border-top: 4px solid #00ffa3;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* =========================================================
+   TOAST NOTIFICATION
+========================================================= */
+
+.toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 14px 20px;
+  border-radius: 10px;
+  color: #00ffa3;
+  font-weight: 600;
+  border: 1px solid #00ffa3;
+  box-shadow: 0 0 20px rgba(0,255,163,0.25);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.4s ease;
+  z-index: 4000;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid #1f1f1f;
+  color: #777;
+  font-size: 0.9rem;
+}
